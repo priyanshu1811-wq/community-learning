@@ -1,136 +1,98 @@
-# Community Learning Hub
+# LearnTogether
 
-A friendly, open space where learners help learners. Share notes, projects, and resources, and grow your skills together.
+> Learn faster by learning with others.
 
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
+LearnTogether is a community-run repository where learners share notes, solve challenges, and review each other's work. Nobody here is an expert at everything, and that is the point.
 
 ---
 
-## About
+## What You Can Do Here
 
-Community Learning Hub is a collaborative repository built by learners, for learners. Whether you are just starting out or already experienced, you can:
+1. **Follow a learning path** and work through topics step by step.
+2. **Take on a weekly challenge** and share your solution.
+3. **Share your notes** so the next learner has a head start.
+4. **Review a peer's work** and give friendly, useful feedback.
 
-- Learn from notes, tutorials, and examples shared by others
-- Share what you have learned to help someone else
-- Practice real-world workflows such as Git, pull requests, and code reviews
+## Learning Paths
 
-No contribution is too small. Fixing a typo counts.
+| Path | Level | Topics |
+|---|---|---|
+| Git and GitHub Basics | Beginner | init, add, commit, branches, pull requests |
+| Linux Essentials | Beginner | Shell, files, permissions, processes |
+| DevOps Foundations | Beginner to Intermediate | Docker, CI/CD, Terraform, cloud basics |
+| Python Practice | Beginner to Intermediate | Syntax, problem solving, small projects |
 
-## Topics Covered
+Each path lives in its own folder under `paths/` with a `START_HERE.md` file.
 
-| Folder | What you will find |
-|---|---|
-| `devops/` | Linux, Git, Docker, CI/CD, Terraform notes |
-| `python/` | Beginner to intermediate Python exercises |
-| `web/` | HTML, CSS, JavaScript mini projects |
-| `resources/` | Curated books, courses, and articles |
-| `projects/` | Community practice projects |
-
-## Repository Structure
+## Folder Layout
 
 ```
-community-learning-hub/
-├── devops/
-├── python/
-├── web/
-├── resources/
-├── projects/
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── LICENSE
-└── README.md
+learntogether/
+├── paths/          # Structured learning paths
+├── challenges/     # Weekly challenges and community solutions
+├── notes/          # Learner-written notes and cheat sheets
+├── resources/      # Recommended links, books, and courses
+└── docs/           # Guides for contributors
 ```
 
-## Getting Started
-
-### 1. Fork the repository
-
-Click the **Fork** button at the top right of this page.
-
-### 2. Clone your fork
+## Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/community-learning-hub.git
-cd community-learning-hub
-```
+# 1. Fork the repo on GitHub, then clone your fork
+git clone https://github.com/<your-username>/learntogether.git
+cd learntogether
 
-### 3. Create a new branch
+# 2. Create a branch for your work
+git checkout -b my-first-contribution
 
-```bash
-git checkout -b add-my-notes
-```
-
-### 4. Make your changes
-
-Add a new note, fix a mistake, or improve an explanation.
-
-### 5. Commit and push
-
-```bash
+# 3. Add or edit something, then save it
 git add .
-git commit -m "Add notes on Git branching"
-git push origin add-my-notes
+git commit -m "Add my notes on Git branching"
+
+# 4. Push and open a pull request
+git push origin my-first-contribution
 ```
 
-### 6. Open a pull request
+New to Git? The `paths/git-and-github-basics` folder walks you through each step.
 
-Go to your fork on GitHub and click **Compare & pull request**. Describe what you changed and why.
+## Your First Contribution
 
-## How to Contribute
+Pick whichever feels comfortable:
 
-We welcome contributions of all kinds:
+- Fix a typo or a broken link
+- Add a note or cheat sheet to `notes/`
+- Submit a solution to a current challenge
+- Suggest a new topic by opening an issue
 
-- **Notes and tutorials:** explain a concept in your own words
-- **Code examples:** small, well-commented, and easy to run
-- **Resources:** useful links, with a one-line description of why they help
-- **Corrections:** typos, broken links, or unclear explanations
-- **Ideas:** open an issue to suggest a new topic
+Look for issues labeled `good first issue`.
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting your first pull request.
+## Ground Rules
 
-### Contribution guidelines
+- Be kind, patient, and encouraging.
+- Explain things simply, since every expert was once a beginner.
+- Keep each pull request focused on one change.
+- Credit your sources.
+- Give feedback that helps people improve.
 
-- Keep content beginner-friendly and clearly written
-- One topic per pull request
-- Use clear commit messages, for example `Add Docker basics notes`
-- Give credit when you reference someone else's work
-- Be respectful in reviews and discussions
+Harassment, discrimination, and spam are not tolerated. Full details are in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
-## Community Rules
+## Need Help?
 
-We want everyone to feel welcome. By participating, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+- Ask a question in [Discussions](../../discussions)
+- Report a problem in [Issues](../../issues)
+- Check [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines
 
-In short:
+## Coming Soon
 
-- Be kind and patient. Everyone starts somewhere.
-- Give constructive feedback.
-- No harassment, discrimination, or spam.
-
-## Getting Help
-
-- **Questions:** open a [GitHub Discussion](../../discussions)
-- **Bugs or broken content:** open an [Issue](../../issues)
-- **Ideas:** start a discussion or open an issue labeled `suggestion`
-
-Issues labeled `good first issue` are a great place to begin.
-
-## Roadmap
-
-- [x] Set up repository structure
-- [x] Add contribution guidelines
-- [ ] Add beginner DevOps learning path
-- [ ] Add weekly community challenges
-- [ ] Add a glossary of common terms
-
-## Contributors
-
-Thanks to everyone who has contributed. Your name could be here next.
+- [ ] Monthly study group schedule
+- [ ] Beginner-friendly Kubernetes path
+- [ ] Community glossary of tech terms
+- [ ] Mentor matching for first-time contributors
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+Released under the [MIT License](LICENSE).
 
 ---
 
-If you find this repository helpful, consider giving it a star. It helps more learners discover it.
+Learning is better together. Welcome aboard.
